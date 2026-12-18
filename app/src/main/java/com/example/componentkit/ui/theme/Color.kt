@@ -1,11 +1,85 @@
 package com.example.componentkit.ui.theme
 
+import androidx.compose.material3.darkColorScheme
+import androidx.compose.material3.lightColorScheme
 import androidx.compose.ui.graphics.Color
 
-val Purple80 = Color(0xFFD0BCFF)
-val PurpleGrey80 = Color(0xFFCCC2DC)
-val Pink80 = Color(0xFFEFB8C8)
+// ---------- LIGHT: white and gold ----------
+val LightColors = lightColorScheme(
+    primary = Color(0xFF8A6500),
+    onPrimary = Color(0xFFFFFFFF),
+    primaryContainer = Color(0xFFFFE08A),
+    onPrimaryContainer = Color(0xFF2B1E00),
+    secondary = Color(0xFF6B5D3E),
+    onSecondary = Color(0xFFFFFFFF),
+    secondaryContainer = Color(0xFFF5E6C0),
+    onSecondaryContainer = Color(0xFF231A00),
+    tertiary = Color(0xFF4F6354),
+    onTertiary = Color(0xFFFFFFFF),
+    tertiaryContainer = Color(0xFFD2E8D4),
+    onTertiaryContainer = Color(0xFF0C200F),
+    background = Color(0xFFFFFFFF),
+    onBackground = Color(0xFF1E1B13),
+    surface = Color(0xFFFFFFFF),
+    onSurface = Color(0xFF1E1B13),
+    surfaceVariant = Color(0xFFF0E6CF),
+    onSurfaceVariant = Color(0xFF4F4632),
+    surfaceTint = Color(0xFF8A6500),
+    surfaceBright = Color(0xFFFFFFFF),
+    surfaceDim = Color(0xFFE6DEC9),
+    surfaceContainerLowest = Color(0xFFFFFFFF),
+    surfaceContainerLow = Color(0xFFFFF9EB),
+    surfaceContainer = Color(0xFFFBF1DB),
+    surfaceContainerHigh = Color(0xFFF6EBD0),
+    surfaceContainerHighest = Color(0xFFF0E4C6),
+    outline = Color(0xFF817662),
+    outlineVariant = Color(0xFFD3C5AC),
+    error = Color(0xFFBA1A1A),
+    onError = Color(0xFFFFFFFF),
+    errorContainer = Color(0xFFFFDAD6),
+    onErrorContainer = Color(0xFF410002),
+    inverseSurface = Color(0xFF343027),
+    inverseOnSurface = Color(0xFFF8F0E0),
+    inversePrimary = Color(0xFFEFC24A),
+    scrim = Color(0xFF000000)
+)
 
-val Purple40 = Color(0xFF6650a4)
-val PurpleGrey40 = Color(0xFF625b71)
-val Pink40 = Color(0xFF7D5260)
+// ---------- DARK: black and lilac ----------
+val DarkColors = darkColorScheme(
+    primary = Color(0xFFCDB4F6),
+    onPrimary = Color(0xFF2E1A55),
+    primaryContainer = Color(0xFF45307A),
+    onPrimaryContainer = Color(0xFFEADDFF),
+    secondary = Color(0xFFCBC2DB),
+    onSecondary = Color(0xFF332D41),
+    secondaryContainer = Color(0xFF4A4458),
+    onSecondaryContainer = Color(0xFFE8DEF8),
+    tertiary = Color(0xFFB5CCB8),
+    onTertiary = Color(0xFF213526),
+    tertiaryContainer = Color(0xFF384C3C),
+    onTertiaryContainer = Color(0xFFD1E8D4),
+    background = Color(0xFF000000),
+    onBackground = Color(0xFFE7E1EA),
+    surface = Color(0xFF0E0C12),
+    onSurface = Color(0xFFE7E1EA),
+    surfaceVariant = Color(0xFF2B2733),
+    onSurfaceVariant = Color(0xFFCBC4D2),
+    surfaceTint = Color(0xFFCDB4F6),
+    surfaceBright = Color(0xFF38333F),
+    surfaceDim = Color(0xFF0E0C12),
+    surfaceContainerLowest = Color(0xFF000000),
+    surfaceContainerLow = Color(0xFF141119),
+    surfaceContainer = Color(0xFF1A171F),
+    surfaceContainerHigh = Color(0xFF241F2A),
+    surfaceContainerHighest = Color(0xFF2E2935),
+    outline = Color(0xFF948E9C),
+    outlineVariant = Color(0xFF4A4551),
+    error = Color(0xFFFFB4AB),
+    onError = Color(0xFF690005),
+    errorContainer = Color(0xFF93000A),
+    onErrorContainer = Color(0xFFFFDAD6),
+    inverseSurface = Color(0xFFE7E1EA),
+    inverseOnSurface = Color(0xFF322F37),
+    inversePrimary = Color(0xFF67509C),
+    scrim = Color(0xFF000000)
+)
